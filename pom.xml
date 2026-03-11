@@ -22,8 +22,8 @@
         <java.version>21</java.version>
         <sonar.exclusions>**/DatabaseInitializer.java</sonar.exclusions>
         <sonar.test.exclusions>**/*Test.java,**/*IT.java</sonar.test.exclusions>
-        <sonar.organization>cs-2026-gupo-2</sonar.organization>
-        <sonar.projectKey>Albermg27_cs-2026-grupo-2</sonar.projectKey>
+        <sonar.projectKey>=adri04ms_cs-2026-grupo-2-main</sonar.projectKey>
+        <sonar.organization>capibara2022</sonar.organization>
     </properties>
     
     <dependencies>
